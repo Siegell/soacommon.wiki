@@ -1,3 +1,4 @@
 Welcome to the soacommon wiki!
+
 diagrams:
-![](docs/bank.png)
+![](https://github.com/Siegell/soacommon/blob/master/docs/bank.png)
